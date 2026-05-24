@@ -1,0 +1,126 @@
+{
+  "dataset": "data_subset_peoples_speech",
+  "total_samples": 300,
+  "mean": {
+    "mean_wer": 0.1803946244812902,
+    "mean_cer": 0.1274200216988652,
+    "mean_sem_sim": 0.8965041709691286,
+    "mean_pesq": 4.643888473510742,
+    "mean_stoi": 0.9999999999999997,
+    "mean_snr": 0.015539985281610219
+  },
+  "best": [
+    {
+      "id": 5,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0000001192092896,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0,
+      "snr": 0.025037597864866257,
+      "prediction": "mr speaker this bill is a long overdue one and its the direct result of a stunning and frankly embarrassing story for the united states",
+      "golden": "mr speaker this bill is a long overdue one and its the direct result of a stunning and frankly embarrassing story for the united states"
+    },
+    {
+      "id": 12,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999999,
+      "snr": 0.024654094129800797,
+      "prediction": "and for me i come to this debate with more concern than many because i still maintain vivid memories of what went on in the streets of south africa during those antiapartheid riots and demonstrations and strategic actions that took place black against white white against black",
+      "golden": "and for me i come to this debate with more concern than many because i still maintain vivid memories of what went on in the streets of south africa during those antiapartheid riots and demonstrations and strategic actions that took place black against white white against black"
+    },
+    {
+      "id": 14,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999998,
+      "snr": 0.018986176699399948,
+      "prediction": "and while our government agencies are doing more today to protect intellectual property than ever before the reality is that we must do much more",
+      "golden": "and while our government agencies are doing more today to protect intellectual property than ever before the reality is that we must do much more"
+    },
+    {
+      "id": 15,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999997,
+      "snr": 0.026505393907427788,
+      "prediction": "in addition to undermining our global economic primacy counterfeit and pirated products can threaten the health and safety of american consumers american pet owners steal income from legitimate businesses deprive american workers of good jobs and undermine the necessary incentive for innovation and creativity which has made america the great country that it is",
+      "golden": "in addition to undermining our global economic primacy counterfeit and pirated products can threaten the health and safety of american consumers american pet owners steal income from legitimate businesses deprive american workers of good jobs and undermine the necessary incentive for innovation and creativity which has made america the great country that it is"
+    },
+    {
+      "id": 19,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0,
+      "snr": 0.016920750960707664,
+      "prediction": "mr speaker ill yield as much time as he may consume to the gentleman from iowa mr king the ranking member of the immigration subcommittee of the judiciary committee",
+      "golden": "mr speaker ill yield as much time as he may consume to the gentleman from iowa mr king the ranking member of the immigration subcommittee of the judiciary committee"
+    }
+  ],
+  "worst": [
+    {
+      "id": 279,
+      "wer": 0.9285714285714286,
+      "cer": 0.9625,
+      "semantic_sim": 0.056981705129146576,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999998,
+      "snr": 1.2425245586200617e-05,
+      "prediction": "and",
+      "golden": "and at guantanamo we should all be honestly say which options are not acceptable"
+    },
+    {
+      "id": 57,
+      "wer": 1.0,
+      "cer": 0.4857142857142857,
+      "semantic_sim": 0.5218563079833984,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0,
+      "snr": 5.177189905225532e-06,
+      "prediction": "californias recognized",
+      "golden": "gentleman california is recommended"
+    },
+    {
+      "id": 238,
+      "wer": 1.0,
+      "cer": 1.0,
+      "semantic_sim": 0.2472483217716217,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999869,
+      "snr": 6.730299355695024e-05,
+      "prediction": "you",
+      "golden": "marianne"
+    },
+    {
+      "id": 167,
+      "wer": 1.3333333333333333,
+      "cer": 0.5714285714285714,
+      "semantic_sim": 0.13759177923202515,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999988,
+      "snr": 2.1226440367172472e-05,
+      "prediction": "a couple of years back",
+      "golden": "gentlemen yields back"
+    },
+    {
+      "id": 82,
+      "wer": 2.0,
+      "cer": 0.5714285714285714,
+      "semantic_sim": 0.7124271988868713,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999992,
+      "snr": 1.087209238903597e-05,
+      "prediction": "gentlemens recognize the spirit",
+      "golden": "gentlemans recognized"
+    }
+  ]
+}

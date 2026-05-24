@@ -1,0 +1,126 @@
+{
+  "dataset": "data_subset_tedlium",
+  "total_samples": 300,
+  "mean": {
+    "mean_wer": 0.06033248939458764,
+    "mean_cer": 0.0382539021412689,
+    "mean_sem_sim": 0.9714599745472272,
+    "mean_pesq": 4.643888473510742,
+    "mean_stoi": 0.9999999999999997,
+    "mean_snr": 2.8914579648168605e-06
+  },
+  "best": [
+    {
+      "id": 0,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0000001192092896,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0000000000000002,
+      "snr": -2.588596998975845e-07,
+      "prediction": "that this makes perfect sense because gamers can achieve more in online worlds than they can in real life they can have stronger social relationships in games than they can have in real life they get better feedback and feel more rewarded in games than they do in real life so he says",
+      "golden": "that this makes perfect sense because gamers can achieve more in online worlds than they can in real life they can have stronger social relationships in games than they can have in real life they get better feedback and feel more rewarded in games than they do in real life so he says"
+    },
+    {
+      "id": 5,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999998,
+      "snr": 0.0,
+      "prediction": "thats something the world needs right now thank you",
+      "golden": "thats something the world needs right now thank you"
+    },
+    {
+      "id": 11,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0000001192092896,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0,
+      "snr": 0.0,
+      "prediction": "but one thing will happen they will think they are happier",
+      "golden": "but one thing will happen they will think they are happier"
+    },
+    {
+      "id": 15,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999997,
+      "snr": 1.0354385722166626e-06,
+      "prediction": "getting a pretty good idea of the happiness of the experiencing self over time",
+      "golden": "getting a pretty good idea of the happiness of the experiencing self over time"
+    },
+    {
+      "id": 16,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0000001192092896,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0,
+      "snr": 5.694909305020701e-06,
+      "prediction": "this guy was a hero jonas salk he took one of the worst scourges of mankind away from us no fear no agony polio puff gone",
+      "golden": "this guy was a hero jonas salk he took one of the worst scourges of mankind away from us no fear no agony polio puff gone"
+    }
+  ],
+  "worst": [
+    {
+      "id": 68,
+      "wer": 0.4166666666666667,
+      "cer": 0.4147465437788018,
+      "semantic_sim": 0.9471327662467957,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999998,
+      "snr": 5.177192861083313e-07,
+      "prediction": "2500 years ago these are ancient dice made out of sheeps knuckles these represent the first game equipment designed by human beings",
+      "golden": "twenty five hundred years ago these are ancient dice made out of sheeps knuckles right before we had awesome game controlers we had sheeps knuckles and these represent the first game equipment designed by human beings"
+    },
+    {
+      "id": 37,
+      "wer": 0.45,
+      "cer": 0.33653846153846156,
+      "semantic_sim": 0.8304082751274109,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999996,
+      "snr": 0.0,
+      "prediction": "25 to 1 great like 25 what what are you feeding sustainable proteins he said",
+      "golden": "two point five to one great two point five to one what what are you feeding sustainable proteins he said"
+    },
+    {
+      "id": 123,
+      "wer": 0.5,
+      "cer": 0.6551724137931034,
+      "semantic_sim": 0.6108834743499756,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0,
+      "snr": 2.0708769170596497e-06,
+      "prediction": "and so in 1982",
+      "golden": "and so in nineteen eighty two"
+    },
+    {
+      "id": 265,
+      "wer": 0.5,
+      "cer": 0.125,
+      "semantic_sim": 0.7398558259010315,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999993,
+      "snr": -2.588596998975845e-07,
+      "prediction": "if youre",
+      "golden": "if youve"
+    },
+    {
+      "id": 273,
+      "wer": 0.6666666666666666,
+      "cer": 0.23333333333333334,
+      "semantic_sim": 0.785845160484314,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0000000000000002,
+      "snr": 4.659471414925065e-06,
+      "prediction": "is that accurate tarlike flavor",
+      "golden": "its that acrid tar like flavor"
+    }
+  ]
+}

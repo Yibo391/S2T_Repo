@@ -1,0 +1,126 @@
+{
+  "dataset": "data_subset_fleurs",
+  "total_samples": 300,
+  "mean": {
+    "mean_wer": 0.06889224292993333,
+    "mean_cer": 0.027420325678636514,
+    "mean_sem_sim": 0.9524441492557526,
+    "mean_pesq": 4.643888473510742,
+    "mean_stoi": 0.9999999999999558,
+    "mean_snr": 0.0016912473111843458
+  },
+  "best": [
+    {
+      "id": 1,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999112,
+      "snr": 0.009637515991926193,
+      "prediction": "in fact it is not easy to find at all even if one knew it existed once inside the cave it is a total isolation",
+      "golden": "in fact it is not easy to find at all even if one knew it existed once inside the cave it is a total isolation"
+    },
+    {
+      "id": 3,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999998,
+      "snr": 1.0354385722166626e-06,
+      "prediction": "there is no universal definition for which manufactured items are antiques some tax agencies define goods older than 100 years as antiques",
+      "golden": "there is no universal definition for which manufactured items are antiques some tax agencies define goods older than 100 years as antiques"
+    },
+    {
+      "id": 6,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999275,
+      "snr": 0.0017329785041511059,
+      "prediction": "you may also wish to consult the advice of governments other than your own but their advice is designed for their citizens",
+      "golden": "you may also wish to consult the advice of governments other than your own but their advice is designed for their citizens"
+    },
+    {
+      "id": 8,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999409,
+      "snr": 0.0031108965631574392,
+      "prediction": "the scenes are displayed on the pyramids and the different pyramids are lit up",
+      "golden": "the scenes are displayed on the pyramids and the different pyramids are lit up"
+    },
+    {
+      "id": 9,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0000001192092896,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999991,
+      "snr": 2.0708769170596497e-06,
+      "prediction": "be careful not to allow fabric to become too hot which can cause shrinkage or in extreme cases scorch",
+      "golden": "be careful not to allow fabric to become too hot which can cause shrinkage or in extreme cases scorch"
+    }
+  ],
+  "worst": [
+    {
+      "id": 292,
+      "wer": 0.2857142857142857,
+      "cer": 0.15254237288135594,
+      "semantic_sim": 0.8987364768981934,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999997,
+      "snr": 0.0,
+      "prediction": "the aspect ratio of this format dividing by 12 to obtain the simplest whole number ratio is therefore said to be free to two",
+      "golden": "the aspect ratio of this format dividing by twelve to obtain the simplest wholenumber ratio is therefore said to be 32"
+    },
+    {
+      "id": 109,
+      "wer": 0.3333333333333333,
+      "cer": 0.05825242718446602,
+      "semantic_sim": 0.8364859223365784,
+      "pesq": 4.643888473510742,
+      "stoi": 0.999999999999913,
+      "snr": 0.002176981884986162,
+      "prediction": "middle order batsman sachin tugdulkar and rekhul dravid performed well and made a hundred run partnership",
+      "golden": "middle order batsmen sachin tendulkar and rahul dravid performed well and made a hundredrun partnership"
+    },
+    {
+      "id": 141,
+      "wer": 0.3333333333333333,
+      "cer": 0.09090909090909091,
+      "semantic_sim": 0.6984391808509827,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0000000000000002,
+      "snr": -5.17719399795169e-07,
+      "prediction": "lakha singh presented the shah pan block bajan as well singer raju khandelwal was accompanying him",
+      "golden": "lakkha singh presented the chhappan bhog bhajan as well singer raju khandelwal was accompanying him"
+    },
+    {
+      "id": 92,
+      "wer": 0.35294117647058826,
+      "cer": 0.0784313725490196,
+      "semantic_sim": 0.9091471433639526,
+      "pesq": 4.643888473510742,
+      "stoi": 0.999999999999978,
+      "snr": 0.00038671912625432014,
+      "prediction": "these are sometimes crowded family beaches with a good range of shops lining the shore so i think its safe",
+      "golden": "these are sometimescrowded family beaches with a good range of shops lining the shore swimming is safe"
+    },
+    {
+      "id": 118,
+      "wer": 0.35714285714285715,
+      "cer": 0.2463768115942029,
+      "semantic_sim": 0.8754100799560547,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999998945,
+      "snr": 0.001486635417677462,
+      "prediction": "between 10 to 11 pm mountain time a fire was started by the inmates in the yard",
+      "golden": "between 10001100 pm mdt a fire was started by the inmates in the yard"
+    }
+  ]
+}

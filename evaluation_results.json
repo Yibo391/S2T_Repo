@@ -1,0 +1,126 @@
+{
+  "dataset": "data_subset_voxpopuli",
+  "total_samples": 300,
+  "mean": {
+    "mean_wer": 0.11667541774043867,
+    "mean_cer": 0.06849942632925374,
+    "mean_sem_sim": 0.9484559523065885,
+    "mean_pesq": 4.643888473510742,
+    "mean_stoi": 1.0,
+    "mean_snr": 9.664086930645984e-07
+  },
+  "best": [
+    {
+      "id": 0,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0000001192092896,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999999,
+      "snr": 0.0,
+      "prediction": "my intention now is to go to north korea in my private capacity to listen in the pursuit of a peace regime to help the eu",
+      "golden": "my intention now is to go to north korea in my private capacity to listen in the pursuit of a peace regime to help the eu"
+    },
+    {
+      "id": 5,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0000001192092896,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0,
+      "snr": 5.177192861083313e-07,
+      "prediction": "the qatari government and the football authorities must take notice",
+      "golden": "the qatari government and the football authorities must take notice"
+    },
+    {
+      "id": 8,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0000001192092896,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0000000000000002,
+      "snr": -7.765791565361724e-07,
+      "prediction": "i hear that the intention is to have a message and i hear that you intend to do something to help those who suffer most",
+      "golden": "i hear that the intention is to have a message and i hear that you intend to do something to help those who suffer most"
+    },
+    {
+      "id": 11,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999996,
+      "snr": 5.177192861083313e-07,
+      "prediction": "we want the free flow of data to be the fifth freedom in europe",
+      "golden": "we want the free flow of data to be the fifth freedom in europe"
+    },
+    {
+      "id": 17,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.000000238418579,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999997,
+      "snr": -2.588596998975845e-07,
+      "prediction": "it will follow closely the development of the consultation procedure launched by the commission with this green paper",
+      "golden": "it will follow closely the development of the consultation procedure launched by the commission with this green paper"
+    }
+  ],
+  "worst": [
+    {
+      "id": 199,
+      "wer": 0.42857142857142855,
+      "cer": 0.375,
+      "semantic_sim": 0.8788332939147949,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999997,
+      "snr": 2.588595862107468e-06,
+      "prediction": "17 member states are less than 80",
+      "golden": "seventeen member states are at less than"
+    },
+    {
+      "id": 63,
+      "wer": 0.45454545454545453,
+      "cer": 0.24444444444444444,
+      "semantic_sim": 0.8154634237289429,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0,
+      "snr": 5.177192861083313e-07,
+      "prediction": "case i dont want to lose anymore time if",
+      "golden": "in any case i dont want to lose any more time"
+    },
+    {
+      "id": 111,
+      "wer": 0.5,
+      "cer": 0.304635761589404,
+      "semantic_sim": 0.9039811491966248,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999998,
+      "snr": -2.588596998975845e-07,
+      "prediction": "like we want to regulate uber the socialists want it for good reasons to make workers pay be paid and we want that cultural workers are paid as well",
+      "golden": "as in seeking to regulate uber when the socialists wanted for good reasons to ensure that workers were paid we want cultural workers to be paid as well"
+    },
+    {
+      "id": 262,
+      "wer": 0.625,
+      "cer": 0.5227272727272727,
+      "semantic_sim": 0.7232236266136169,
+      "pesq": 4.643888473510742,
+      "stoi": 1.0,
+      "snr": 1.9155573681928217e-05,
+      "prediction": "in 2009 budget is finished",
+      "golden": "the two thousand and nine budget is finished"
+    },
+    {
+      "id": 120,
+      "wer": 2.98,
+      "cer": 2.3457627118644067,
+      "semantic_sim": 0.3393894135951996,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999999,
+      "snr": 0.0,
+      "prediction": "amendment 389 521 833 997 998 999 1016 1018 1021 1022 1022 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033 1033",
+      "golden": "eighty six three hundred and eighty nine five hundred and twenty one eight hundred and thirty three nine hundred and ninety seven nine hundred and ninety eight nine hundred and ninety nine one thousand and sixteen one thousand and eighteen one thousand and twenty one one thousand and twenty two"
+    }
+  ]
+}

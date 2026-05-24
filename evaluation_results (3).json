@@ -1,0 +1,126 @@
+{
+  "dataset": "data_subset_librispeech",
+  "total_samples": 300,
+  "mean": {
+    "mean_wer": 0.09887550493995578,
+    "mean_cer": 0.04981613432276572,
+    "mean_sem_sim": 0.9051323496301968,
+    "mean_pesq": 4.643888473510742,
+    "mean_stoi": 0.9999999999999981,
+    "mean_snr": 0.03401143693471776
+  },
+  "best": [
+    {
+      "id": 1,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999996,
+      "snr": 2.6403606170788407e-05,
+      "prediction": "we all have a bit of a liking for him at the bottom of our hearts though we cant respect him",
+      "golden": "we all have a bit of a liking for him at the bottom of our hearts though we cant respect him"
+    },
+    {
+      "id": 3,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999997,
+      "snr": 5.177192861083313e-07,
+      "prediction": "we live together in families tribes and nations",
+      "golden": "we live together in families tribes and nations"
+    },
+    {
+      "id": 4,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0000001192092896,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999994,
+      "snr": 1.0354385722166626e-06,
+      "prediction": "he has tried that road and knows that it is the wrong road",
+      "golden": "he has tried that road and knows that it is the wrong road"
+    },
+    {
+      "id": 6,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.0000001192092896,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999998,
+      "snr": 0.0,
+      "prediction": "certainly sir smugglers are smugglers indeed",
+      "golden": "certainly sir smugglers are smugglers indeed"
+    },
+    {
+      "id": 8,
+      "wer": 0.0,
+      "cer": 0.0,
+      "semantic_sim": 1.000000238418579,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999675,
+      "snr": 0.5603711605072021,
+      "prediction": "can you tell with what instruments they did it",
+      "golden": "can you tell with what instruments they did it"
+    }
+  ],
+  "worst": [
+    {
+      "id": 255,
+      "wer": 0.5,
+      "cer": 0.52,
+      "semantic_sim": 0.443401575088501,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999998,
+      "snr": -5.17719399795169e-07,
+      "prediction": "when it was the 559th night",
+      "golden": "when it was the five hundred and fifty ninth night"
+    },
+    {
+      "id": 194,
+      "wer": 0.5227272727272727,
+      "cer": 0.44594594594594594,
+      "semantic_sim": 0.9458504915237427,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999996,
+      "snr": 0.007758855354040861,
+      "prediction": "his order has produced 40 popes 200 cardinals 50 patriarchs 1600 archbishops 4600 bishops 4 emperors 12 emperesses 46 kings 41 queens 3600 canonized saints and has been in existence for 1400 years",
+      "golden": "his order has produced forty popes two hundred cardinals fifty patriarchs sixteen hundred archbishops four thousand six hundred bishops four emperors twelve empresses forty six kings forty one queens three thousand six hundred canonized saints and has been in existence for fourteen hundred years"
+    },
+    {
+      "id": 68,
+      "wer": 0.6666666666666666,
+      "cer": 0.3125,
+      "semantic_sim": 0.5751103162765503,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999996,
+      "snr": -2.588596998975845e-07,
+      "prediction": "seeming good spears last night mr gerr hey",
+      "golden": "seemed in good spirits last night mister gurr eh"
+    },
+    {
+      "id": 28,
+      "wer": 0.75,
+      "cer": 0.6763285024154589,
+      "semantic_sim": 0.42714643478393555,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999998,
+      "snr": -2.588596998975845e-07,
+      "prediction": "a look after the details as well as the bit currents mrs farindor added",
+      "golden": "i look after the details as well as the big currents missus farrinder added in a tone as explanatory as could be expected of such a woman and with a smile of which the sweetness was thrilling to her listener"
+    },
+    {
+      "id": 104,
+      "wer": 1.0,
+      "cer": 0.47619047619047616,
+      "semantic_sim": 0.21733227372169495,
+      "pesq": 4.643888473510742,
+      "stoi": 0.9999999999999989,
+      "snr": 5.2807048632530496e-05,
+      "prediction": "wensherty arts yon",
+      "golden": "when churchyards yawn"
+    }
+  ]
+}
